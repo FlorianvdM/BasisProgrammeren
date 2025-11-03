@@ -13,4 +13,5 @@ with open(bestand_pad, 'r', encoding='utf-8') as bestand:
 for naam in regels:
     print(f"Hallo {naam}")
 
-
+with open(resultaat_pad, 'w', encoding='utf-8') as f:
+    f.write(f"Aantal namen = {aantal_regels}")
