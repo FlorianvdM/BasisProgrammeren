@@ -1,1 +1,1 @@
-Aantal namen = 11
+Aantal namen = 10
